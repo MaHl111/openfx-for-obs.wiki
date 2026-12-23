@@ -21,7 +21,7 @@
 | [Layer Effects](Layer-Effects) | Add an outline, a drop shadow or glow, an inner shadow or a gradient |
 | [Lens](Lens) | Fish-eye, barrel and pincushion distortion, retro CRT screen, pinhole camera |
 
-**[Audio Visualizer](Audio-Visualizer)** is a source of its own: up to four layers of bars, curves and waveforms, each following its own audio. It comes with the release after 0.1.1.
+**[Audio Visualizer](Audio-Visualizer)** is a source of its own: up to four layers of bars, curves and waveforms, each following its own audio.
 
 You can put several filters on one source. OBS applies them from top to bottom, so the order changes the result: a Blur below Layer Effects also blurs the outline, a Blur above it doesn't.
 

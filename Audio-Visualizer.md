@@ -4,9 +4,6 @@ Audio Visualizer draws sound as moving bars, a curve or a waveform. It has **fou
 
 It is a **source**, not a filter, and its background is transparent.
 
-> [!NOTE]
-> Audio Visualizer is not part of version 0.1.1. It comes with the next release.
-
 <!-- SCREENSHOT: two layers, music as bars and voice as a waveform -->
 > 📷 *Screenshot: overview.*
 
