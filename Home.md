@@ -1,6 +1,6 @@
 # OpenFX for OBS Studio
 
-**OpenFX** is a free, open source collection of visual effect filters for [OBS Studio](https://obsproject.com) 31 and newer, on Windows, macOS and Linux.
+**OpenFX** is a free, open source collection of visual effect filters and an audio visualizer for [OBS Studio](https://obsproject.com) 31 and newer, on Windows, macOS and Linux.
 
 <!-- SCREENSHOT: one scene that uses several OpenFX filters -->
 > 📷 *Screenshot: OpenFX in action.*
@@ -20,6 +20,8 @@
 | [Color Grade](Color-Grade) | Adjust brightness and color, match cameras, create a look |
 | [Layer Effects](Layer-Effects) | Add an outline, a drop shadow or glow, an inner shadow or a gradient |
 | [Lens](Lens) | Fish-eye, barrel and pincushion distortion, retro CRT screen, pinhole camera |
+
+**[Audio Visualizer](Audio-Visualizer)** is a source of its own: up to four layers of bars, curves and waveforms, each following its own audio. It comes with the release after 0.1.1.
 
 You can put several filters on one source. OBS applies them from top to bottom, so the order changes the result: a Blur below Layer Effects also blurs the outline, a Blur above it doesn't.
 

@@ -10,6 +10,10 @@
 - [Layer Effects](Layer-Effects)
 - [Lens](Lens)
 
+**Sources**
+
+- [Audio Visualizer](Audio-Visualizer)
+
 **Contribute**
 
 - [Translations](Contributing-Translations)
